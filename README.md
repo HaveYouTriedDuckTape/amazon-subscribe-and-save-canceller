@@ -2,7 +2,6 @@
 
 [![Version](https://img.shields.io/badge/version-2.0.0-1f2937?style=flat-square)](https://github.com/HaveYouTriedDuckTape/amazon-subscribe-and-save-canceller/releases)
 [![License](https://img.shields.io/badge/license-MIT-1f2937?style=flat-square)](https://github.com/HaveYouTriedDuckTape/amazon-subscribe-and-save-canceller/blob/main/LICENSE)
-[![Marketplaces](https://img.shields.io/badge/marketplaces-23_worldwide-1f2937?style=flat-square)](#supported-marketplaces)
 
 A lightweight desktop browser userscript that sequentially cancels active Amazon Subscribe & Save subscriptions via an on-page control panel across 23 Amazon marketplaces worldwide. It runs entirely locally in your existing browser session and includes a keyword keep-filter, auto-scrolling for long lists, optional limits, a dry-run mode, and automatic stops on login, 2FA, or CAPTCHA prompts.
 
