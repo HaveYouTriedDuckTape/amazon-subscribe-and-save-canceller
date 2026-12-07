@@ -32,7 +32,7 @@ A userscript manager is a free browser extension that lets your browser run smal
 
 ## Usage
 
-1. Open your Amazon Subscribe & Save page on a desktop browser (for example `amazon.com/auto-deliveries`, `amazon.co.uk/auto-deliveries`, or `amazon.de/auto-deliveries`) and make sure the **Subscriptions** tab is selected.
+1. Open your Amazon Subscribe & Save page on a desktop browser (for example amazon.com/auto-deliveries, amazon.co.uk/auto-deliveries, or amazon.de/auto-deliveries) and make sure the **Subscriptions** tab is selected.
 2. The **S&S Canceller** panel appears in the bottom-right corner. Use `EN`/`DE` to switch the interface language, `⇄` to move the panel to the left side, or `–` to collapse it.
 3. If you have a long list of subscriptions, click **Load all** first so every item is loaded onto the page.
 4. *(Optional)* Enter comma-separated keywords under **Keep these subscriptions** (e.g. `coffee, diapers`) to exclude specific items, or expand **More options** to set a **Max count**, pick a reason, or enable **Dry-run**.
