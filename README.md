@@ -115,7 +115,7 @@ Click the **Tampermonkey** icon in your browser toolbar. Use the toggle next to 
 
 - **License:** Released under the [MIT License](https://github.com/HaveYouTriedDuckTape/amazon-subscribe-and-save-canceller/blob/main/LICENSE).
 - **Disclaimer:** Independent open-source project not affiliated with or endorsed by Amazon. Use at your own risk; users are responsible for complying with Amazon's Terms of Service. If Amazon changes its page layout, please report the issue via [GitHub Issues](https://github.com/HaveYouTriedDuckTape/amazon-subscribe-and-save-canceller/issues) along with the copied log.
-- **AI / LLM Disclosure:** The userscript (`amazon-subscribe-and-save-canceller.user.js`) and this documentation were created and iteratively audited with **Gemini 4 Neon** (Google, Gemini for Web Paid Tier / Gemini Notebook, December 2026) based on locally provided HTML/DOM snippets not included in this repository. Project direction, browser testing, and release management were performed by the maintainer; because the LLM drafted and audited the code statically without live execution, testing with **Dry-run** or **Max count (`1`)** is recommended on first use.
+- **AI / LLM Disclosure:** The userscript (`amazon-subscribe-and-save-canceller.user.js`) and this documentation were created and iteratively audited with **Gemini 4 Neon** (Google, Gemini for Web Paid Tier / Gemini Notebook, December 2026)
 
 ---
 
