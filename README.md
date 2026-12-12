@@ -1,6 +1,6 @@
 # Amazon Subscribe & Save Canceller
 
-[![Version](https://img.shields.io/badge/version-2.0.1-1f2937?style=flat-square)](https://github.com/HaveYouTriedDuckTape/amazon-subscribe-and-save-canceller/releases)
+[![Version](https://img.shields.io/badge/version-2.0.1-1f2937?style=flat-square)](https://github.com/HaveYouTriedDuckTape/amazon-subscribe-and-save-canceller/)
 [![License](https://img.shields.io/badge/license-MIT-1f2937?style=flat-square)](https://github.com/HaveYouTriedDuckTape/amazon-subscribe-and-save-canceller/blob/main/LICENSE)
 
 A lightweight desktop browser userscript that sequentially cancels active Amazon Subscribe & Save subscriptions via an on-page control panel across 23 Amazon marketplaces worldwide. It runs entirely locally in your existing browser session and provides a live keyword keep-filter, auto-scrolling for long lists, optional limits, a dry-run mode, and automatic stops on login, 2FA, or CAPTCHA prompts.
@@ -31,10 +31,8 @@ Install **Tampermonkey** (or **Violentmonkey**), a free browser extension that r
 ## Usage
 
 1. Open your Amazon Subscribe & Save page in a desktop browser (e.g. [amazon.com/auto-deliveries](https://www.amazon.com/auto-deliveries), [amazon.co.uk/auto-deliveries](https://www.amazon.co.uk/auto-deliveries), or [amazon.de/auto-deliveries](https://www.amazon.de/auto-deliveries)) and select the **Subscriptions** tab.
-2. The **S&S Canceller** panel appears in the bottom-right corner. Use `EN`/`DE` to switch the interface language, `⇄` to dock the panel on the left, or `–` to collapse it.
-3. For long subscription lists, click **Load all** first so lazy-loaded items are loaded into the page.
-4. *(Optional)* Enter comma-separated keywords under **Keep these subscriptions** (e.g. `coffee, diapers`) to exclude items, or expand **More options** to set a **Max count**, select a cancellation reason, or enable **Dry-run**.
-5. Click **Cancel all**, confirm the dialog, and keep the tab open until the status banner reports completion. Click **Stop** at any time to abort immediately.
+2. For long subscription lists, click **Load all** first so lazy-loaded items are loaded into the page.
+3. Click **Cancel all**, confirm the dialog, and keep the tab open until the status banner reports completion. Click **Stop** at any time to abort immediately.
 
 ### Controls
 
